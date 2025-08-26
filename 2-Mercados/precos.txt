@@ -1,0 +1,23 @@
+Preços em cada supermercado:
+Supermercado 1: 11,00 11,00 11,00 11,00 11,00 
+Supermercado 2: 11,00 11,00 11,00 11,00 11,00 
+Supermercado 3: 11,00 11,00 11,00 11,00 11,00 
+Supermercado 4: 11,00 11,00 11,00 11,00 11,00 
+Supermercado 5: 11,00 11,00 11,00 11,00 11,00 
+
+Média de preço por produto:
+Produto 1: 11,00
+Produto 2: 11,00
+Produto 3: 11,00
+Produto 4: 11,00
+Produto 5: 11,00
+
+Soma de preços por supermercado:
+Supermercado 1: 55,00
+Supermercado 2: 55,00
+Supermercado 3: 55,00
+Supermercado 4: 55,00
+Supermercado 5: 55,00
+
+Supermercado mais barato: Supermercado 1 - Total: 55,00
+Supermercado mais caro: Supermercado 1 - Total: 55,00

@@ -1,0 +1,19 @@
+Nome e notas de cada aluno:
+alan - Nota 1: 3,00, Nota 2: 5,00
+ana - Nota 1: 9,00, Nota 2: 2,00
+
+Média de cada aluno:
+alan - Média: 4,00
+ana - Média: 5,50
+
+Maior nota: 9,00 - Aluno: ana
+Menor nota: 2,00 - Aluno: ana
+Maior média: 5,50 - Aluno: ana
+Menor média: 4,00 - Aluno: alan
+Média geral da turma: 4,75
+
+Alunos acima da média geral:
+ana
+
+Alunos abaixo da média geral:
+alan
